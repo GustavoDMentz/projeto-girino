@@ -52,10 +52,17 @@ Em 2025, a taxa de fecundidade do Brasil foi de **1,54 filho por mulher**, abaix
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="leiame/escuro/g2_fecundidade_e_selic.png">
-  <img src="leiame/g2_fecundidade_e_selic.png" alt="Dois gráficos de 2000 a 2025. Os filhos por mulher caem de 2,39 na estimativa do IBGE, ou 2,06 na contagem do SINASC, para 1,54. A Selic sobe e desce: passa de 23% em 2003, cai a menos de 3% em 2020 e volta a cerca de 14% em 2025.">
+  <img src="leiame/g2_fecundidade_e_selic.png" alt="Dois gráficos de 2000 a 2025. Os filhos por mulher caem de 2,39 em 2000 para 1,77 em 2013, ficam perto disso até 2018, com 1,76, e chegam a 1,54 em 2025. A Selic vai de 18% a 23% em 2003, cai a 8% em 2013, sobe a 14% em 2016, desce a 3% em 2020 e volta a 14% em 2025.">
 </picture>
 
-Quem olhar só os níveis acha até uma relação **positiva** entre Selic e fecundidade (+0,50), porque as duas caíram ao longo dos anos. Comparando cada mês com o mesmo mês do ano anterior, ela some (+0,03). No caminho também houve recessão, Zika e pandemia.
+Mesmo assim, quem comparar os dois números mês a mês vai achar uma relação, e **ao contrário do esperado**: juro mais alto com *mais* filhos. É que os dois eram altos em 2000 e caíram desde então. Quando se compara a mudança de um ano para o outro, a relação some:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="leiame/escuro/g7_relacao_some.png">
+  <img src="leiame/g7_relacao_some.png" alt="Dois gráficos de pontos, um por mês. À esquerda, o nível da Selic e os filhos por mulher sobem juntos, com correlação de 0,50. À direita, as mudanças em 12 meses formam uma nuvem sem direção, com correlação de 0,03.">
+</picture>
+
+Isso ainda não prova que os juros não têm efeito: recessão, Zika e pandemia aconteceram no caminho e embaralham a conta. Por isso o estudo precisou de um teste melhor.
 
 ## 3. O teste dos juros
 
