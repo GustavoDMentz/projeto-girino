@@ -1,0 +1,3 @@
+1b76a1bd3c66dce787bc9ef5ca0f997cb4b57481ef871198b8ae218993781565  fgts_sint.zip
+f19ba7e50aea87ddeaf9e94bfe6ced6a6e5901c52dea8ab24e161abf9b2f8fcd  ogu.zip
+54c064bda1abcae40a2ad18bbce384aa980e01ae13077c8ed213da5f5a12715e  fgts_analitico.zip

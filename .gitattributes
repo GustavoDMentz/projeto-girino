@@ -1,0 +1,6 @@
+*.parquet binary
+*.png binary
+*.gz binary
+painel/** linguist-documentation
+results/** linguist-generated
+src/painel_modelo.html linguist-documentation

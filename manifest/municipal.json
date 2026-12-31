@@ -1,0 +1,365 @@
+{
+ "coleta": "2026-12-31T16:03:13.961501",
+ "itens": [
+  {
+   "arq": "pop/POPSBR00.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR00.zip",
+   "sha256": "414c80043b1f46aa2e1dfeed518879262e898d926f47de5ca9f38f5dbd211e88"
+  },
+  {
+   "arq": "pop/POPSBR01.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR01.zip",
+   "sha256": "769f88d91df737451e14e9c6cfebe336ad94e7b6491cd9f3d5165d0b0622b47e"
+  },
+  {
+   "arq": "pop/POPSBR02.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR02.zip",
+   "sha256": "e439d3157528a05238c924cb6be2c0935968c49ecc85a4e1e5230be2035b8d47"
+  },
+  {
+   "arq": "pop/POPSBR03.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR03.zip",
+   "sha256": "022c9386ff794005fff66a0cd3bd2e61fc73b9ea10f79fde05bb4df5fb2ffe63"
+  },
+  {
+   "arq": "pop/POPSBR04.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR04.zip",
+   "sha256": "a39b4c7618abe9b37d4d16e55d37676258258792788c6e087a114022a2c0dd4e"
+  },
+  {
+   "arq": "pop/POPSBR05.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR05.zip",
+   "sha256": "019eb1dbd0cf164c433ed468002eb7f98af8b6d2a2dbc6d49fa8b636dba68113"
+  },
+  {
+   "arq": "pop/POPSBR06.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR06.zip",
+   "sha256": "b5cadc05d46f2663d853919a88111a04398d2e440f5cbc926ed80116fbcfedf1"
+  },
+  {
+   "arq": "pop/POPSBR07.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR07.zip",
+   "sha256": "1ee501c2ef814f2d15b72df55e4d1d9908bb2db772322bbadd8157f984e194df"
+  },
+  {
+   "arq": "pop/POPSBR08.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR08.zip",
+   "sha256": "67fa7cf9550478bd56c454b4036d8023d98286e215b0dab597257f426dd500b1"
+  },
+  {
+   "arq": "pop/POPSBR09.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR09.zip",
+   "sha256": "09cd1c42abef09b0e859864d53011c706fbaa6c4f24c12cbcc6e3378df3d90a2"
+  },
+  {
+   "arq": "pop/POPSBR10.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR10.zip",
+   "sha256": "09d73461b67145db701995eb3b813b68641d75b710f9716d50479ed1f4fbb0bb"
+  },
+  {
+   "arq": "pop/POPSBR11.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR11.zip",
+   "sha256": "c888e3f81419ccbdf99e7a1d287dee8ca4e309c4e7a8a54768aa13b396ac54d5"
+  },
+  {
+   "arq": "pop/POPSBR12.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR12.zip",
+   "sha256": "647d464a18ccc658084456f76a4bcca98251448f2bb606b1405ce20a6d0d54f9"
+  },
+  {
+   "arq": "pop/POPSBR13.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR13.zip",
+   "sha256": "426434193e259004161b2fe3c67482e765b2449de0a9106b8f9795fbd218e605"
+  },
+  {
+   "arq": "pop/POPSBR14.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR14.zip",
+   "sha256": "760bb9ee8314d0afdda8343e0ba5abf167b2bf02af400a5556ed64815cedf7d9"
+  },
+  {
+   "arq": "pop/POPSBR15.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR15.zip",
+   "sha256": "2b0834c2ed57f7bf4f3ae48739993680c06b192729acbdf5085c4c01839d776e"
+  },
+  {
+   "arq": "pop/POPSBR16.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR16.zip",
+   "sha256": "57d89d81737579674a90217d1f1e091d747bcc558e7578cea6d4f068bd00a7ce"
+  },
+  {
+   "arq": "pop/POPSBR17.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR17.zip",
+   "sha256": "973be04222a7c4496a69326fd71a533fbdc0533205b3176aebf099e109b803d9"
+  },
+  {
+   "arq": "pop/POPSBR18.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR18.zip",
+   "sha256": "65ee675288065175a663678861dd33b51e91cbaad33bcfb3553be3d7837dd703"
+  },
+  {
+   "arq": "pop/POPSBR19.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR19.zip",
+   "sha256": "c7358931ef4ca2047ab0fd4e70c6a6f8b93eec5d7610dcfd72aa141e372716e7"
+  },
+  {
+   "arq": "pop/POPSBR20.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR20.zip",
+   "sha256": "02d0a48edebf15d5e74d50b1fffe8ec9a9f49758d346b8eede1eb4920488b1d3"
+  },
+  {
+   "arq": "pop/POPSBR21.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR21.zip",
+   "sha256": "de6142870d23386bf5f1f0cf1fb8291a5093693debdb2e8c14bdf9cf49c41b21"
+  },
+  {
+   "arq": "pop/POPSBR22.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR22.zip",
+   "sha256": "8619497c4adcb87133aab68666ed6604209b812047e9b51e3608db00a2c8e731"
+  },
+  {
+   "arq": "pop/POPSBR23.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR23.zip",
+   "sha256": "c49b35794dc235bad8a4a0dbc530a82aeae589e03a366a3c17a8325e6c24d5f4"
+  },
+  {
+   "arq": "pop/POPSBR24.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR24.zip",
+   "sha256": "cbf5549a5f9b37160e2fe3a5f97123a7747e371d4c433a8aa8a3276ad41dcc53"
+  },
+  {
+   "arq": "pop/POPSBR25.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR25.zip",
+   "sha256": "20daaa86214eacdaadc17867d511b3ce8357f90df2b4525284fb50499f905f1d"
+  },
+  {
+   "arq": "pop/POPSBR26.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPSVS/POPSBR26.zip",
+   "sha256": "6c7801fb0681bc2e8d68d51238be7111a8c126935512096d5cc05787785f04b6"
+  },
+  {
+   "arq": "estban/200012.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200012_ESTBAN.ZIP",
+   "sha256": "f1060d405cc07b318a039f5d0bfa8177dc49af287163b254ec78ee9c1dfa9cc1"
+  },
+  {
+   "arq": "estban/200112.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200112_ESTBAN.ZIP",
+   "sha256": "21dbbd40cf1d83abe4417fdd9b7fb151be21e762da8ad24fc304d1317c6ade6e"
+  },
+  {
+   "arq": "estban/200212.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200212_ESTBAN.ZIP",
+   "sha256": "c28e579cd63d797f2b20f449be8f5ccd9a85f90eaf014b1bafac0d2be967e1e3"
+  },
+  {
+   "arq": "estban/200312.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200312_ESTBAN.ZIP",
+   "sha256": "046956610166694d33e8ca8892477a40674059653c21c4eb99bc4464b1226260"
+  },
+  {
+   "arq": "estban/200412.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200412_ESTBAN.ZIP",
+   "sha256": "c71f9e9002402806dc9e632579e645af84ead97990b7c162c86471d491b4aa9f"
+  },
+  {
+   "arq": "estban/200512.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200512_ESTBAN.ZIP",
+   "sha256": "1d7a03d359ffec463d4df0e773ca2ea6a0068f80aaa40ac2eda554a7e9026bdb"
+  },
+  {
+   "arq": "estban/200612.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200612_ESTBAN.ZIP",
+   "sha256": "ac3fcf41f29c475c699ab072f96c676ca537899a4560f0ced24ac312fe8b8c78"
+  },
+  {
+   "arq": "estban/200712.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200712_ESTBAN.ZIP",
+   "sha256": "36ef3ae0361f8bdb84c1799d116be3efa8964846791a57650d72eb613c41507a"
+  },
+  {
+   "arq": "estban/200812.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200812_ESTBAN.ZIP",
+   "sha256": "d2092b27898db2e57fb95b5849813ce29c502b2853543c0c6a0e7d56baa09281"
+  },
+  {
+   "arq": "estban/200912.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/200912_ESTBAN.ZIP",
+   "sha256": "81dc8f832605a38cc5bf6b103a439f5eabacd2e5da14db11226ee88ebf97edcb"
+  },
+  {
+   "arq": "estban/201012.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201012_ESTBAN.ZIP",
+   "sha256": "a8e50d0896696c6af86a9d3ff20a9a5584268aad75e32d8caa45bbcc4932edc3"
+  },
+  {
+   "arq": "estban/201112.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201112_ESTBAN.ZIP",
+   "sha256": "b4a6e4959c81280469fdff3e8064b6cb4ce6079b68b1aafae3bc810d1bcfe038"
+  },
+  {
+   "arq": "estban/201212.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201212_ESTBAN.ZIP",
+   "sha256": "042b968e38bb0e3a2c81301c793c3350cd9d533a94b0d22497b3e245973d486b"
+  },
+  {
+   "arq": "estban/201312.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201312_ESTBAN.ZIP",
+   "sha256": "24d3c0038053e1579c6036460e1676d151688e5aaa8db371dd791ff6fa19b25e"
+  },
+  {
+   "arq": "estban/201412.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201412_ESTBAN.ZIP",
+   "sha256": "a477dfbb3372e7e3d26ad9653c5806d3881af2d5ef3f175a3f83c668a4585347"
+  },
+  {
+   "arq": "estban/201512.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201512_ESTBAN.ZIP",
+   "sha256": "24dbac225522b65cd83593cd5c6d49a298e4bd9d5ae80a0bb3a5b42986cd01d3"
+  },
+  {
+   "arq": "estban/201612.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201612_ESTBAN.ZIP",
+   "sha256": "7edd69b01f66d70629f8865a69c571958dd855172e86a09ca3f76fc65a046acb"
+  },
+  {
+   "arq": "estban/201712.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201712_ESTBAN.ZIP",
+   "sha256": "0cee879f103d5a802cb7f554482ce863e08c7c4477251beea13c9cbf57e60b2a"
+  },
+  {
+   "arq": "estban/201812.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201812_ESTBAN.ZIP",
+   "sha256": "ab6e466e2c7bfc86d04b215e65768d23aaea090a77a9be65399e61fdebd73bc7"
+  },
+  {
+   "arq": "estban/201912.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/201912_ESTBAN.ZIP",
+   "sha256": "9e2a39eb43ea264b22ec65c6a4ef7e439b22ec44773ff6d98ea1bd3a107a5ced"
+  },
+  {
+   "arq": "estban/202012.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/202012_ESTBAN.ZIP",
+   "sha256": "b638c12ed5ca0ab18617342e137f8c6e6318aa537da6cda9bc3291fb81fac6bb"
+  },
+  {
+   "arq": "estban/202112.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/202112_ESTBAN.ZIP",
+   "sha256": "fc3cb94ad11db1342fba365cbf96e824cd5cc4b0d524c8ce161edf26df54b9fe"
+  },
+  {
+   "arq": "estban/202212.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/202212_ESTBAN.ZIP",
+   "sha256": "a0bb9efec56bfd355ac3747fdc74b2725964932d559ff2ec2cea73c570772712"
+  },
+  {
+   "arq": "estban/202312.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/202312_ESTBAN.ZIP",
+   "sha256": "d4941c7edf0873db0d80549f4dff5d9a972ac23a08fb830c2db0f2c30d30e901"
+  },
+  {
+   "arq": "estban/202412.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/202412_ESTBAN.ZIP",
+   "sha256": "0b7ae44de8439c7316ffcde83d12fc641f537deb083120e3f0dbc23d435fd183"
+  },
+  {
+   "arq": "estban/202512.zip",
+   "url": "https://www.bcb.gov.br/content/estatisticas/estatistica_bancaria_estban/municipio/202512_ESTBAN.ZIP",
+   "sha256": "2e058b9eeeaacfcbc5773bef5d74689ad833e6aa08c16b73967602633bbd2359"
+  },
+  {
+   "arq": "sidra/ocup2000.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/1435/n6/all/v/96/p/2000/c1/0/c63/0,2518,3468,1055?formato=json",
+   "sha256": "855ed899d85b081685d0626927dbb77c818d2a234878a304ecbee7a04cc041ee"
+  },
+  {
+   "arq": "sidra/ocup2010.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/3216/n6/all/v/96/p/2010/c63/0,2518,9893,1055?formato=json",
+   "sha256": "ea8281f36324a545f777ed2779e12e92fd2e36f2b840effb909eb20fc23da109"
+  },
+  {
+   "arq": "sidra/urb2000.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/1435/n6/all/v/96/p/2000/c1/0,1/c63/0?formato=json",
+   "sha256": "d409e1fc44b1ede0be6d25ee9a27216a442fe30e98b8d51c464f9459f2cf6379"
+  },
+  {
+   "arq": "sidra/renda2000.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/2415/n6/all/v/878/p/2000/c63/95826?formato=json",
+   "sha256": "4e1c69d5feda962e7c896889bfde6eddae7328bb595a7cf8411766be68bf8017"
+  },
+  {
+   "arq": "sidra/renda2010.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/3563/n6/all/v/all/p/2010?formato=json",
+   "sha256": "24edb6fadd797c0b7b898fcf1775c1d30854614aeb6c45a1587742d607798bce"
+  },
+  {
+   "arq": "sidra/ocup2022.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/9930/n6/all/v/381/p/2022/c63/95826,73554,4343,1055?formato=json",
+   "sha256": "10e625cb5b1291ef3e20767d1d51e485b35560e427e16c9cfa9e710329701390"
+  },
+  {
+   "arq": "sidra/pib_mun_a.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37/p/2002-2011?formato=json",
+   "sha256": "f5cc90d07af239bd57d6b8cfe73cdbd7fabe2ea455704305326ba33e39a8cfa4"
+  },
+  {
+   "arq": "sidra/pib_mun_b.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/all/v/37/p/2012-2024?formato=json",
+   "sha256": "82e81b7cb36a14bc03f416e2c49b82cfc998c191d95aeb891eec8cb9e73dc5fd"
+  },
+  {
+   "arq": "sidra/desemp_uf.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/4099/n3/all/v/4099/p/all?formato=json",
+   "sha256": "65cc4501b7fa25b70c501e9c34502c569cd0a8cbc878d7031b038f4fc1e4d06f"
+  },
+  {
+   "arq": "sidra/rend_uf.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/5436/n3/all/v/5932/p/all/c2/6794?formato=json",
+   "sha256": "605df93ee00d9d63191117bcab67607e518205e19994a01cc7cbfa8e877cd4ea"
+  },
+  {
+   "arq": "sidra/rend_uf_mulher.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/5436/n3/all/v/5932/p/all/c2/5?formato=json",
+   "sha256": "27a1c8ebd1b8b144ab22d9d21605fdbf19d44416465461812b6cdcce34684896"
+  },
+  {
+   "arq": "sidra/partic_uf_sexo.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/4093/n3/all/v/4096/p/all/c2/5?formato=json",
+   "sha256": "bacb3417db7ac1720b610fbce7ca201905c97f77ccb683707f47e8f3127e8acd"
+  },
+  {
+   "arq": "sidra/inform_uf.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/4708/n3/all/v/12466/p/all?formato=json",
+   "sha256": "c257565aac7592b77bf8efa1ed04567ed682dc1ef1dc503ee983e2362cf2a7d4"
+  },
+  {
+   "arq": "sidra/rend_cap.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/5436/n6/all/v/5932/p/all/c2/6794?formato=json",
+   "sha256": "2f254642a264b4545e74ae21e508d79766ece86721234dbe3c429133c7bf4f9f"
+  },
+  {
+   "arq": "sidra/desemp_cap.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/4099/n6/all/v/4099/p/all?formato=json",
+   "sha256": "c20f6e78f5a10f26a0291621b179e7720533e3dac73d9ed2f1bd64d172d93a2b"
+  },
+  {
+   "arq": "pop/listatcu.txt",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/IBGE/POPTCU/",
+   "sha256": "c29a28a49a72341950d135ad13855a8cf16914e7f6fa305b4896cd9797023a88"
+  },
+  {
+   "arq": "sidra/ipca_aluguel.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63/p/all/c315/7447?formato=json",
+   "sha256": "42e7e1eb2a348f21bb1ff62b9064d99c336f45c086b153c18eaef20d86dd041e"
+  },
+  {
+   "arq": "sidra/rc_nasc.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/2612/n1/all/v/all/p/all/c2/0?formato=json",
+   "sha256": "a40ca8452a24ee137572786c7f49823800aa41606fc4fdf648361752f4e534d0"
+  },
+  {
+   "arq": "sidra/casamentos_uf.json",
+   "url": "https://apisidra.ibge.gov.br/values/t/4412/n3/all/v/all/p/all?formato=json",
+   "sha256": "88fb524461a1afd148135a2c313f63e5ba7a49da459f485dd6801effbf6b421c"
+  }
+ ]
+}

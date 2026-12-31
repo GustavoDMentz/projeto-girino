@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, cite o projeto como abaixo."
+title: "Projeto Girino: juros, custo de moradia e fecundidade no Brasil"
+type: dataset
+authors:
+  - name: "Projeto Girino"
+date-released: "2026-12-31"
+version: "1.0"
+url: "https://github.com/GustavoDMentz/projeto-girino"
+license:
+  - MIT
+  - CC-BY-4.0

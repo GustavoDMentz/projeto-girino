@@ -1,0 +1,10 @@
+# Dados brutos e intermediarios: publicos, baixados pelo codigo (~5 GB). Ver manifest/
+data/
+.venv/
+__pycache__/
+.pytest_cache/
+results/logs/
+# Artigos com direitos autorais e rascunho arquivado
+references/pdf/
+docs/proposta/
+*.part*

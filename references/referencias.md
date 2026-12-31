@@ -1,0 +1,18 @@
+# Referências
+- Aksoy, C. G. (2016). Short-term effects of house prices on birth rates. EBRD WP 192.
+- Adserà, A.; Menéndez, A. (2011). Fertility changes in Latin America in periods of economic uncertainty. Population Studies 65(1), 37–56. https://pmc.ncbi.nlm.nih.gov/articles/PMC3616445
+- Alderotti, G. et al. (2021). Employment Instability and Fertility in Europe: A Meta-Analysis. Demography 58(3), 871–900. https://doi.org/10.1215/00703370-9164737
+- Castro, M. C. et al. (2018). PNAS 115(24), 6177–6182. https://doi.org/10.1073/pnas.1718476115
+- Cumming, F.; Dettling, L. (2024). Monetary Policy and Birth Rates. Review of Economic Studies 91(1), 229–258. https://doi.org/10.1093/restud/rdad034 — versão lida: https://www.federalreserve.gov/econres/feds/files/2020002pap.pdf
+- Currie, J.; Schwandt, H. (2014). PNAS 111(41), 14734–14739. https://doi.org/10.1073/pnas.1408975111
+- Daysal, N. M. et al. (2020). IZA DP 13417. https://repec.iza.org/dp13417.pdf
+- Dettling, L.; Kearney, M. (2014). J. Public Economics 110, 82–100. https://doi.org/10.1016/j.jpubeco.2013.09.009 (WP: NBER 17485)
+- Dettling, L.; Kearney, M. NBER WP 33446. https://www.nber.org/papers/w33446
+- Do, Y. (2025). The Impact of Housing Costs on the Total Fertility Rate. https://doi.org/10.2139/ssrn.5368509
+- Kim, J. H.; Lee, H.; Lee, S. K. (2022). J. Behavioral and Experimental Finance 34. https://doi.org/10.1016/j.jbef.2022.100633
+- Li, W. (2024). Labour Economics 90, 102572. https://doi.org/10.1016/j.labeco.2024.102572
+- Lovenheim, M.; Mumford, K. (2013). Review of Economics and Statistics 95(2), 464–475.
+- van Doornik, B.; Fazio, D.; Ramadorai, T.; Skrastiņš, J. (2024). Housing and Fertility. CEPR DP 19805. https://conference.nber.org/conf_papers/f209752.pdf
+- van Wijk, D.; Feijten, P. (2025). https://pmc.ncbi.nlm.nih.gov/articles/PMC12618740/
+- Belchior, C. A.; Gonzaga, G.; Ulyssea, G. (2023). Unpacking Neighborhood Effects. IZA DP 16113. https://docs.iza.org/dp16113.pdf
+- Teixeira, C. S. S. et al. (2025). MCMV and leprosy: 100 Million Brazilian Cohort. BMC Public Health 25, 2647. https://doi.org/10.1186/s12889-025-22701-8
