@@ -201,7 +201,7 @@ Em cidades pequenas, junte vários anos. Antes de 2013 o registro era incompleto
 <details>
 <summary><b>Instalar, testar e refazer tudo</b></summary>
 
-Precisa de Linux, Python 3.12, [uv](https://docs.astral.sh/uv/) e `curl`. Usa cerca de 1,5 GB de memória e 5 GB de disco.
+Precisa de Linux, Python 3.12, [uv](https://docs.astral.sh/uv/) e `curl`. Usa cerca de 1,5 GB de memória e 6 GB de disco.
 
 ```bash
 git clone https://github.com/GustavoDMentz/projeto-girino.git
@@ -212,9 +212,9 @@ uv pip install --python .venv/bin/python -r requirements.txt
 ./executar.sh                           # baixa os dados e refaz tudo
 ```
 
-O download dos nascimentos leva cerca de uma hora; o resto, alguns minutos. Se o disco do sistema for pequeno, defina `GIRINO_TMP` com uma pasta temporária em outro disco.
+Reserve de duas a três horas, quase tudo download; os cálculos levam poucos minutos. Se a rede cair, rode de novo: o que já baixou é reaproveitado. Se o disco do sistema for pequeno, defina `GIRINO_TMP` com uma pasta temporária em outro disco.
 
-Cada etapa foi executada, mas o `executar.sh` inteiro ainda não foi testado do zero em outra máquina. As fontes podem corrigir dados ou mudar endereços: se um número não bater, compare o hash com o de `manifest/`.
+**Testado do zero em 31/12/2026**, a partir de uma cópia limpa deste repositório e com todos os dados baixados de novo. Na primeira tentativa, o teste parou quando o servidor do INEP cortou a conexão; o download foi corrigido e a execução, retomada até o fim. Todas as tabelas saíram iguais às publicadas (diferença menor que 0,000000001). O teste foi na mesma máquina do projeto, ainda não em outra. As fontes podem corrigir dados ou mudar endereços: se um número não bater, compare o hash com o de `manifest/`.
 
 </details>
 

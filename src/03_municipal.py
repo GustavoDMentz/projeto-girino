@@ -26,7 +26,7 @@ def get(j):
         for k in range(2):
             try:
                 if u.startswith('ftp'):
-                    subprocess.run(['curl','-sS','--retry','3','-m','300','-o',str(f),u],check=True); return n,f.stat().st_size,u
+                    t=f.with_name(f.name+'.part'); subprocess.run(['curl','-sS','--retry','3','-m','300','-o',str(t),u],check=True); t.rename(f); return n,f.stat().st_size,u
                 r=S.get(u,timeout=150)
                 if r.status_code==200 and not r.content[:15].lower().startswith(b'<!doctype'): f.write_bytes(r.content); return n,len(r.content),u
                 e=f'{r.status_code} {r.text[:160]}'
@@ -40,3 +40,4 @@ if __name__=='__main__':
         if x[1]=='ERRO' or 'sidra' in x[0]: print(x)
     print(sum(x[1]!='ERRO' for x in r),'ok de',len(r))
     (R/'data/raw/manifesto_municipal.json').write_text(json.dumps(dict(coleta=dt.datetime.now().isoformat(),itens=[dict(arq=a,url=u,sha256=hashlib.sha256((R/'data/raw'/a).read_bytes()).hexdigest()) for a,s,u in r if s!='ERRO']),indent=1))
+    if any(x[1]=='ERRO' for x in r): raise SystemExit('Download incompleto: rode de novo; o que ja baixou e reaproveitado.')

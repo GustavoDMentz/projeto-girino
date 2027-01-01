@@ -26,3 +26,4 @@
 | 22 | Escopo | O responsável decidiu usar somente dados públicos | Proposta de microdados arquivada |
 | 23 | Revisão independente | Contas replicadas; 12 críticas, todas conferidas com código próprio (`src/15_conferencia_revisao.py`) e aceitas | Textos corrigidos; ver `08_revisao_independente.md` |
 | 24 | MCMV | A regra do plano exige "insuficiente" quando a pré-tendência falha; eu havia posto "associação" | Rebaixado |
+| 25 | Teste do zero (31/12/2026) | Clone limpo, dados baixados de novo. Parou no Censo Escolar (conexão cortada pelo INEP); corrigido e retomado até o fim, 13 testes passando. Tabelas iguais às publicadas (< 1e-9); hashes dos arquivos de BCB, IBGE, MDS, INEP e MCMV idênticos | Download do INEP retomável; falhas de download agora interrompem a execução |

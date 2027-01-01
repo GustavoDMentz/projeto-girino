@@ -52,6 +52,8 @@ F=[('fipezap.xlsx','https://downloads.fipe.org.br/indices/fipezap/fipezap-series
 if __name__=='__main__':
     with ThreadPoolExecutor(5) as ex:
         a=ex.map(sgs,SGS); b=ex.map(arq,F)
+        a,b=list(a),list(b)
         for x in a: print(x[0],SGS[x[0]],x[1],x[2])
         for x in b: print(x)
     (D/'manifesto.json').write_text(json.dumps(dict(coleta=dt.datetime.now().isoformat(),sgs=SGS,arquivos={n:u for n,u in F},sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in D.iterdir() if p.name!='manifesto.json'}),ensure_ascii=False,indent=1))
+    if any(x[1]=='ERRO' for x in a+b): raise SystemExit('Download incompleto: rode de novo; o que ja baixou e reaproveitado.')
